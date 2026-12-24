@@ -1,6 +1,6 @@
 # Soirée quiz
 
-Un jeu de soirée en français : 26 épreuves de quiz dans une seule page, à jouer à plusieurs sur le même écran.
+Un jeu de soirée en français : 29 épreuves de quiz dans une seule page, à jouer à plusieurs sur le même écran.
 
 **Jouer : https://babazin.github.io/soiree-quiz/**
 
